@@ -4,7 +4,7 @@ export const EPHEMERIS_V2_INDEX = Object.freeze({
   "formatVersion": "1.0.0",
   "chunkSchema": "ephemeris.chunk.v2",
   "encoder": "binary-f32-gzip",
-  "generatedOn": "2026-11-29T16:12:17.278Z",
+  "generatedOn": "2026-11-30T20:10:37.430Z",
   "compatibility": {
     "manifestSchema": "ephemeris.manifest.v2",
     "requiredFrame": "ECLIPJ2000",
@@ -15,7 +15,7 @@ export const EPHEMERIS_V2_INDEX = Object.freeze({
   "source": {
     "provider": "JPL NAIF / JPL Horizons",
     "kernel": "de442s.bsp",
-    "retrievedOn": "2026-11-29",
+    "retrievedOn": "2026-11-30",
     "canonicalDataset": "data/ephemeris/v2/source.json"
   },
   "frame": "ECLIPJ2000",
@@ -30,8 +30,8 @@ export const EPHEMERIS_V2_INDEX = Object.freeze({
   },
   "window": {
     "startUtc": "1766-07-23T00:00:00Z",
-    "endUtc": "2026-11-30T00:00:00Z",
-    "days": 95094
+    "endUtc": "2026-12-01T00:00:00Z",
+    "days": 95095
   },
   "datasets": {
     "primary": {
@@ -9565,7 +9565,7 @@ export const EPHEMERIS_V2_INDEX = Object.freeze({
         }
       },
       "coverageStartUtc": "2020-07-31T00:00:00Z",
-      "coverageEndUtc": "2026-11-29T00:00:00Z"
+      "coverageEndUtc": "2026-11-30T00:00:00Z"
     },
     "cassini": {
       "key": "cassini",
@@ -9632,7 +9632,7 @@ export const EPHEMERIS_V2_INDEX = Object.freeze({
         }
       },
       "coverageStartUtc": "1997-10-16T00:00:00Z",
-      "coverageEndUtc": "2026-11-29T00:00:00Z"
+      "coverageEndUtc": "2026-11-30T00:00:00Z"
     },
     "juno-spacecraft": {
       "key": "juno-spacecraft",
@@ -9831,7 +9831,7 @@ export const EPHEMERIS_V2_INDEX = Object.freeze({
         }
       },
       "coverageStartUtc": "2026-04-03T00:00:00Z",
-      "coverageEndUtc": "2026-11-29T00:00:00Z"
+      "coverageEndUtc": "2026-11-30T00:00:00Z"
     }
   },
   "chunks": [
@@ -9990,14 +9990,14 @@ export const EPHEMERIS_V2_INDEX = Object.freeze({
       "sha256": "8d4945edced99751390635c8a7959d4f0d6fc64375511e2d05c83d5d7a004a5b"
     },
     {
-      "id": "primary-primary-historical-1955-07-24-1986-11-30",
+      "id": "primary-primary-historical-1955-07-24-1986-12-01",
       "stream": "primary",
       "group": "primary",
       "kind": "historical",
       "startUtc": "1955-07-24T00:00:00Z",
-      "endUtc": "1986-11-30T00:00:00Z",
+      "endUtc": "1986-12-01T00:00:00Z",
       "stepSeconds": 86400,
-      "samplesPerBody": 11453,
+      "samplesPerBody": 11454,
       "bodyKeys": [
         "sun",
         "mercury",
@@ -10015,18 +10015,18 @@ export const EPHEMERIS_V2_INDEX = Object.freeze({
       "contentType": "application/octet-stream",
       "compression": "gzip",
       "vectorEncoding": "float32-le",
-      "url": "../../data/ephemeris/v2/chunks/primary/primary/primary-primary-historical-1955-07-24-1986-11-30.bin.gz",
-      "byteLength": 1252108,
-      "uncompressedByteLength": 1512251,
-      "sha256": "74db3eb51fb957eb05d6b0f2420adb3b27fdbc1def2cd308ea242b65e73d6b49"
+      "url": "../../data/ephemeris/v2/chunks/primary/primary/primary-primary-historical-1955-07-24-1986-12-01.bin.gz",
+      "byteLength": 1252215,
+      "uncompressedByteLength": 1512383,
+      "sha256": "a94183303fe4837bc93c849cac8a6f987d925adf3cb98ddbd0b64360985e7cb0"
     },
     {
-      "id": "primary-primary-recent-1986-11-30-2026-11-30",
+      "id": "primary-primary-recent-1986-12-01-2026-12-01",
       "stream": "primary",
       "group": "primary",
       "kind": "recent",
-      "startUtc": "1986-11-30T00:00:00Z",
-      "endUtc": "2026-11-30T00:00:00Z",
+      "startUtc": "1986-12-01T00:00:00Z",
+      "endUtc": "2026-12-01T00:00:00Z",
       "stepSeconds": 86400,
       "samplesPerBody": 14611,
       "bodyKeys": [
@@ -10046,10 +10046,10 @@ export const EPHEMERIS_V2_INDEX = Object.freeze({
       "contentType": "application/octet-stream",
       "compression": "gzip",
       "vectorEncoding": "float32-le",
-      "url": "../../data/ephemeris/v2/chunks/primary/primary/primary-primary-recent-1986-11-30-2026-11-30.bin.gz",
-      "byteLength": 1604842,
+      "url": "../../data/ephemeris/v2/chunks/primary/primary/primary-primary-recent-1986-12-01-2026-12-01.bin.gz",
+      "byteLength": 1604836,
       "uncompressedByteLength": 1929103,
-      "sha256": "14be4caf0134b228dfa188930ace29e7619a1de2e77bbffb40c33321e62bbd3d"
+      "sha256": "8e4b8511dda0b016b4a879c7b8ab4727bc37cfb466ff7d42b75f0a3e1a1ee8e8"
     },
     {
       "id": "auxiliary-dwarf-planets-historical-1766-07-23-1800-01-02",
@@ -10231,14 +10231,14 @@ export const EPHEMERIS_V2_INDEX = Object.freeze({
       "sha256": "cf991d40bb959c8db099584d0ffdcd75f33c84b16a880ba1a09a959a4fd88636"
     },
     {
-      "id": "auxiliary-dwarf-planets-historical-1981-06-23-2006-11-30",
+      "id": "auxiliary-dwarf-planets-historical-1981-06-23-2006-12-01",
       "stream": "auxiliary",
       "group": "dwarf-planets",
       "kind": "historical",
       "startUtc": "1981-06-23T00:00:00Z",
-      "endUtc": "2006-11-30T00:00:00Z",
+      "endUtc": "2006-12-01T00:00:00Z",
       "stepSeconds": 86400,
-      "samplesPerBody": 9292,
+      "samplesPerBody": 9293,
       "bodyKeys": [
         "triton",
         "larissa",
@@ -10251,18 +10251,18 @@ export const EPHEMERIS_V2_INDEX = Object.freeze({
       "contentType": "application/octet-stream",
       "compression": "gzip",
       "vectorEncoding": "float32-le",
-      "url": "../../data/ephemeris/v2/chunks/auxiliary/dwarf-planets/auxiliary-dwarf-planets-historical-1981-06-23-2006-11-30.bin.gz",
-      "byteLength": 588703,
-      "uncompressedByteLength": 669454,
-      "sha256": "68e94d44f13bb9be04e70a10d711e1802ff56a9343dc485713f2b7cc354289a0"
+      "url": "../../data/ephemeris/v2/chunks/auxiliary/dwarf-planets/auxiliary-dwarf-planets-historical-1981-06-23-2006-12-01.bin.gz",
+      "byteLength": 588766,
+      "uncompressedByteLength": 669526,
+      "sha256": "50901bfff6bec65cb7dcb5d55933b2ef1f53ea9fd2b84b9e455b5343da1a6c75"
     },
     {
-      "id": "auxiliary-dwarf-planets-recent-2006-11-30-2026-11-30",
+      "id": "auxiliary-dwarf-planets-recent-2006-12-01-2026-12-01",
       "stream": "auxiliary",
       "group": "dwarf-planets",
       "kind": "recent",
-      "startUtc": "2006-11-30T00:00:00Z",
-      "endUtc": "2026-11-30T00:00:00Z",
+      "startUtc": "2006-12-01T00:00:00Z",
+      "endUtc": "2026-12-01T00:00:00Z",
       "stepSeconds": 86400,
       "samplesPerBody": 7306,
       "bodyKeys": [
@@ -10293,18 +10293,18 @@ export const EPHEMERIS_V2_INDEX = Object.freeze({
       "contentType": "application/octet-stream",
       "compression": "gzip",
       "vectorEncoding": "float32-le",
-      "url": "../../data/ephemeris/v2/chunks/auxiliary/dwarf-planets/auxiliary-dwarf-planets-recent-2006-11-30-2026-11-30.bin.gz",
-      "byteLength": 1711078,
+      "url": "../../data/ephemeris/v2/chunks/auxiliary/dwarf-planets/auxiliary-dwarf-planets-recent-2006-12-01-2026-12-01.bin.gz",
+      "byteLength": 1711095,
       "uncompressedByteLength": 1929353,
-      "sha256": "a3e77992b3800ef5b3b25e1fc6b7b30bce3af8364d54741912c1a8db80e97cd2"
+      "sha256": "183de4ddae51be4d47e900bb7020d369a116ec16aeea83b4630ed549b00cbe0e"
     },
     {
-      "id": "auxiliary-belt-recent-2006-11-30-2026-11-30",
+      "id": "auxiliary-belt-recent-2006-12-01-2026-12-01",
       "stream": "auxiliary",
       "group": "belt",
       "kind": "recent",
-      "startUtc": "2006-11-30T00:00:00Z",
-      "endUtc": "2026-11-30T00:00:00Z",
+      "startUtc": "2006-12-01T00:00:00Z",
+      "endUtc": "2026-12-01T00:00:00Z",
       "stepSeconds": 86400,
       "samplesPerBody": 7306,
       "bodyKeys": [
@@ -10412,10 +10412,10 @@ export const EPHEMERIS_V2_INDEX = Object.freeze({
       "contentType": "application/octet-stream",
       "compression": "gzip",
       "vectorEncoding": "float32-le",
-      "url": "../../data/ephemeris/v2/chunks/auxiliary/belt/auxiliary-belt-recent-2006-11-30-2026-11-30.bin.gz",
-      "byteLength": 8090001,
+      "url": "../../data/ephemeris/v2/chunks/auxiliary/belt/auxiliary-belt-recent-2006-12-01-2026-12-01.bin.gz",
+      "byteLength": 8090009,
       "uncompressedByteLength": 8680840,
-      "sha256": "71cd7fe80c038d350fa4a1c9f8391e0abb6e7258066e82a897ccef5149545f76"
+      "sha256": "6eea556cff6ecce5dba82dcb87bcb5a07bfb437b9b404f1f1a040582b041dd2f"
     },
     {
       "id": "auxiliary-near-earth-historical-1766-07-23-1900-01-02",
@@ -10439,14 +10439,14 @@ export const EPHEMERIS_V2_INDEX = Object.freeze({
       "sha256": "8cf353b4c11cb3b167603718a95c7104abb856a2afc298d34a44322f7a781fd3"
     },
     {
-      "id": "auxiliary-near-earth-historical-1900-01-02-2006-11-30",
+      "id": "auxiliary-near-earth-historical-1900-01-02-2006-12-01",
       "stream": "auxiliary",
       "group": "near-earth",
       "kind": "historical",
       "startUtc": "1900-01-02T00:00:00Z",
-      "endUtc": "2006-11-30T00:00:00Z",
+      "endUtc": "2006-12-01T00:00:00Z",
       "stepSeconds": 86400,
-      "samplesPerBody": 39049,
+      "samplesPerBody": 39050,
       "bodyKeys": [
         "bennu"
       ],
@@ -10454,18 +10454,18 @@ export const EPHEMERIS_V2_INDEX = Object.freeze({
       "contentType": "application/octet-stream",
       "compression": "gzip",
       "vectorEncoding": "float32-le",
-      "url": "../../data/ephemeris/v2/chunks/auxiliary/near-earth/auxiliary-near-earth-historical-1900-01-02-2006-11-30.bin.gz",
-      "byteLength": 435707,
-      "uncompressedByteLength": 468969,
-      "sha256": "cd3089d99fb27a92785ba6052819eff4587b8ba225d00a0d074787063c326947"
+      "url": "../../data/ephemeris/v2/chunks/auxiliary/near-earth/auxiliary-near-earth-historical-1900-01-02-2006-12-01.bin.gz",
+      "byteLength": 435719,
+      "uncompressedByteLength": 468981,
+      "sha256": "3ee43e5ee3f0d1ced77139b709f504c4a6eb91bb254a01c3e04cf6bbeefa46ad"
     },
     {
-      "id": "auxiliary-near-earth-recent-2006-11-30-2026-11-30",
+      "id": "auxiliary-near-earth-recent-2006-12-01-2026-12-01",
       "stream": "auxiliary",
       "group": "near-earth",
       "kind": "recent",
-      "startUtc": "2006-11-30T00:00:00Z",
-      "endUtc": "2026-11-30T00:00:00Z",
+      "startUtc": "2006-12-01T00:00:00Z",
+      "endUtc": "2026-12-01T00:00:00Z",
       "stepSeconds": 86400,
       "samplesPerBody": 7306,
       "bodyKeys": [
@@ -10478,18 +10478,18 @@ export const EPHEMERIS_V2_INDEX = Object.freeze({
       "contentType": "application/octet-stream",
       "compression": "gzip",
       "vectorEncoding": "float32-le",
-      "url": "../../data/ephemeris/v2/chunks/auxiliary/near-earth/auxiliary-near-earth-recent-2006-11-30-2026-11-30.bin.gz",
+      "url": "../../data/ephemeris/v2/chunks/auxiliary/near-earth/auxiliary-near-earth-recent-2006-12-01-2026-12-01.bin.gz",
       "byteLength": 326048,
       "uncompressedByteLength": 351089,
-      "sha256": "9417cfb53bc7559fb611d03d7843ce1f1fabe01c7b2645fbdc8470a085d6dc66"
+      "sha256": "fee74ea67d0d200a4a564916289ff1be64cd59931a939ef12c67f4013406f33e"
     },
     {
-      "id": "auxiliary-comets-recent-2006-11-30-2026-11-30",
+      "id": "auxiliary-comets-recent-2006-12-01-2026-12-01",
       "stream": "auxiliary",
       "group": "comets",
       "kind": "recent",
-      "startUtc": "2006-11-30T00:00:00Z",
-      "endUtc": "2026-11-30T00:00:00Z",
+      "startUtc": "2006-12-01T00:00:00Z",
+      "endUtc": "2026-12-01T00:00:00Z",
       "stepSeconds": 86400,
       "samplesPerBody": 7306,
       "bodyKeys": [
@@ -10504,10 +10504,10 @@ export const EPHEMERIS_V2_INDEX = Object.freeze({
       "contentType": "application/octet-stream",
       "compression": "gzip",
       "vectorEncoding": "float32-le",
-      "url": "../../data/ephemeris/v2/chunks/auxiliary/comets/auxiliary-comets-recent-2006-11-30-2026-11-30.bin.gz",
-      "byteLength": 476787,
+      "url": "../../data/ephemeris/v2/chunks/auxiliary/comets/auxiliary-comets-recent-2006-12-01-2026-12-01.bin.gz",
+      "byteLength": 476786,
       "uncompressedByteLength": 526447,
-      "sha256": "ec5c107b2c206af6ef5d732eea7243b416c0d2f3fcebd1d76a78b43d4ff6b04e"
+      "sha256": "ec0cb82de956cda6c5dd60f091b9ba8d149bf3e3d439c4b673ee7e5ab4c5912c"
     },
     {
       "id": "auxiliary-spacecraft-historical-1911-09-30-1972-03-04",
@@ -10651,14 +10651,14 @@ export const EPHEMERIS_V2_INDEX = Object.freeze({
       "sha256": "cc43d73ff2b55762bc4ab2c6a47a95e6f8d88d6dfbe0f1ffb50d8c90b1ae91bc"
     },
     {
-      "id": "auxiliary-spacecraft-historical-2006-01-20-2006-11-30",
+      "id": "auxiliary-spacecraft-historical-2006-01-20-2006-12-01",
       "stream": "auxiliary",
       "group": "spacecraft",
       "kind": "historical",
       "startUtc": "2006-01-20T00:00:00Z",
-      "endUtc": "2006-11-30T00:00:00Z",
+      "endUtc": "2006-12-01T00:00:00Z",
       "stepSeconds": 86400,
-      "samplesPerBody": 315,
+      "samplesPerBody": 316,
       "bodyKeys": [
         "voyager-1",
         "voyager-2",
@@ -10671,18 +10671,18 @@ export const EPHEMERIS_V2_INDEX = Object.freeze({
       "contentType": "application/octet-stream",
       "compression": "gzip",
       "vectorEncoding": "float32-le",
-      "url": "../../data/ephemeris/v2/chunks/auxiliary/spacecraft/auxiliary-spacecraft-historical-2006-01-20-2006-11-30.bin.gz",
-      "byteLength": 21221,
-      "uncompressedByteLength": 23126,
-      "sha256": "0db9a45e418b4cf229354dbfa9845d41a467c659c1bffbaa2f202f71a4194165"
+      "url": "../../data/ephemeris/v2/chunks/auxiliary/spacecraft/auxiliary-spacecraft-historical-2006-01-20-2006-12-01.bin.gz",
+      "byteLength": 21286,
+      "uncompressedByteLength": 23198,
+      "sha256": "8e9427785a97d3b51204a6d92d59c072472cd2cea1c0f2f4f43abaf808a7765a"
     },
     {
-      "id": "auxiliary-spacecraft-recent-2006-11-30-2026-11-30",
+      "id": "auxiliary-spacecraft-recent-2006-12-01-2026-12-01",
       "stream": "auxiliary",
       "group": "spacecraft",
       "kind": "recent",
-      "startUtc": "2006-11-30T00:00:00Z",
-      "endUtc": "2026-11-30T00:00:00Z",
+      "startUtc": "2006-12-01T00:00:00Z",
+      "endUtc": "2026-12-01T00:00:00Z",
       "stepSeconds": 86400,
       "samplesPerBody": 7306,
       "bodyKeys": [
@@ -10702,10 +10702,10 @@ export const EPHEMERIS_V2_INDEX = Object.freeze({
       "contentType": "application/octet-stream",
       "compression": "gzip",
       "vectorEncoding": "float32-le",
-      "url": "../../data/ephemeris/v2/chunks/auxiliary/spacecraft/auxiliary-spacecraft-recent-2006-11-30-2026-11-30.bin.gz",
-      "byteLength": 651628,
+      "url": "../../data/ephemeris/v2/chunks/auxiliary/spacecraft/auxiliary-spacecraft-recent-2006-12-01-2026-12-01.bin.gz",
+      "byteLength": 651662,
       "uncompressedByteLength": 964900,
-      "sha256": "8a08d6af7872308776dbbce18fa2dbd5c1606bd78a827dc88db7e0269d4ac7a1"
+      "sha256": "0de2f0816e766ede7474191bc5553ea5929e1378ead4525340c40bebc39f97c2"
     }
   ]
 });
