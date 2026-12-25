@@ -3,7 +3,7 @@
   "ephemerisSource": {
     "provider": "JPL NAIF / JPL Horizons",
     "kernel": "de442s.bsp",
-    "retrievedOn": "2026-12-24"
+    "retrievedOn": "2026-12-25"
   },
   "frame": "ECLIPJ2000",
   "origin": "SSB",
@@ -13,13 +13,13 @@
   },
   "window": {
     "startUtc": "1766-07-23T00:00:00Z",
-    "endUtc": "2026-12-25T00:00:00Z",
-    "days": 95119
+    "endUtc": "2026-12-26T00:00:00Z",
+    "days": 95120
   },
   "cadence": {
     "step": "P1D",
     "stepSeconds": 86400,
-    "samplesPerBody": 95119
+    "samplesPerBody": 95120
   },
   "targets": [
     {
