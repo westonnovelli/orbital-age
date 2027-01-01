@@ -3,7 +3,7 @@
   "formatVersion": "1.0.0",
   "chunkSchema": "ephemeris.chunk.v2",
   "encoder": "binary-f32-gzip",
-  "generatedOn": "2026-12-31T15:14:59.257Z",
+  "generatedOn": "2027-01-01T15:46:40.303Z",
   "compatibility": {
     "manifestSchema": "ephemeris.manifest.v2",
     "requiredFrame": "ECLIPJ2000",
@@ -14,7 +14,7 @@
   "source": {
     "provider": "JPL NAIF / JPL Horizons",
     "kernel": "de442s.bsp",
-    "retrievedOn": "2026-12-31",
+    "retrievedOn": "2027-01-01",
     "canonicalDataset": "data/ephemeris/v2/source.json"
   },
   "frame": "ECLIPJ2000",
@@ -29,8 +29,8 @@
   },
   "window": {
     "startUtc": "1766-07-23T00:00:00Z",
-    "endUtc": "2027-01-01T00:00:00Z",
-    "days": 95126
+    "endUtc": "2027-01-02T00:00:00Z",
+    "days": 95127
   },
   "datasets": {
     "primary": {
@@ -9564,7 +9564,7 @@
         }
       },
       "coverageStartUtc": "2020-07-31T00:00:00Z",
-      "coverageEndUtc": "2026-12-31T00:00:00Z"
+      "coverageEndUtc": "2027-01-01T00:00:00Z"
     },
     "cassini": {
       "key": "cassini",
@@ -9631,7 +9631,7 @@
         }
       },
       "coverageStartUtc": "1997-10-16T00:00:00Z",
-      "coverageEndUtc": "2026-12-31T00:00:00Z"
+      "coverageEndUtc": "2027-01-01T00:00:00Z"
     },
     "juno-spacecraft": {
       "key": "juno-spacecraft",
@@ -9830,7 +9830,7 @@
         }
       },
       "coverageStartUtc": "2026-04-03T00:00:00Z",
-      "coverageEndUtc": "2026-12-31T00:00:00Z"
+      "coverageEndUtc": "2027-01-01T00:00:00Z"
     }
   },
   "chunks": [
@@ -9989,14 +9989,14 @@
       "sha256": "8d4945edced99751390635c8a7959d4f0d6fc64375511e2d05c83d5d7a004a5b"
     },
     {
-      "id": "primary-primary-historical-1955-07-24-1987-01-01",
+      "id": "primary-primary-historical-1955-07-24-1987-01-02",
       "stream": "primary",
       "group": "primary",
       "kind": "historical",
       "startUtc": "1955-07-24T00:00:00Z",
-      "endUtc": "1987-01-01T00:00:00Z",
+      "endUtc": "1987-01-02T00:00:00Z",
       "stepSeconds": 86400,
-      "samplesPerBody": 11485,
+      "samplesPerBody": 11486,
       "bodyKeys": [
         "sun",
         "mercury",
@@ -10014,18 +10014,18 @@
       "contentType": "application/octet-stream",
       "compression": "gzip",
       "vectorEncoding": "float32-le",
-      "url": "../../data/ephemeris/v2/chunks/primary/primary/primary-primary-historical-1955-07-24-1987-01-01.bin.gz",
-      "byteLength": 1255664,
-      "uncompressedByteLength": 1516475,
-      "sha256": "521d1f211e64b8393919974edc1b95f13602c292bbca5fd437b4a195078ce6ed"
+      "url": "../../data/ephemeris/v2/chunks/primary/primary/primary-primary-historical-1955-07-24-1987-01-02.bin.gz",
+      "byteLength": 1255755,
+      "uncompressedByteLength": 1516607,
+      "sha256": "98bc57fb302f29cf8bba73e3228498c2e5a0ef614863794d52fd0c50739ea5bf"
     },
     {
-      "id": "primary-primary-recent-1987-01-01-2027-01-01",
+      "id": "primary-primary-recent-1987-01-02-2027-01-02",
       "stream": "primary",
       "group": "primary",
       "kind": "recent",
-      "startUtc": "1987-01-01T00:00:00Z",
-      "endUtc": "2027-01-01T00:00:00Z",
+      "startUtc": "1987-01-02T00:00:00Z",
+      "endUtc": "2027-01-02T00:00:00Z",
       "stepSeconds": 86400,
       "samplesPerBody": 14611,
       "bodyKeys": [
@@ -10045,10 +10045,10 @@
       "contentType": "application/octet-stream",
       "compression": "gzip",
       "vectorEncoding": "float32-le",
-      "url": "../../data/ephemeris/v2/chunks/primary/primary/primary-primary-recent-1987-01-01-2027-01-01.bin.gz",
-      "byteLength": 1604649,
+      "url": "../../data/ephemeris/v2/chunks/primary/primary/primary-primary-recent-1987-01-02-2027-01-02.bin.gz",
+      "byteLength": 1604647,
       "uncompressedByteLength": 1929103,
-      "sha256": "c8f7f738ef8e68beb36c804db6779cc24eeaf083645806f26a4348b25ba47aa4"
+      "sha256": "dc499dd1a374c624f51119a27e6a1ca8b5ed99fec50cbdb4cc04a667062c3ca0"
     },
     {
       "id": "auxiliary-dwarf-planets-historical-1766-07-23-1800-01-02",
@@ -10230,14 +10230,14 @@
       "sha256": "cf991d40bb959c8db099584d0ffdcd75f33c84b16a880ba1a09a959a4fd88636"
     },
     {
-      "id": "auxiliary-dwarf-planets-historical-1981-06-23-2007-01-01",
+      "id": "auxiliary-dwarf-planets-historical-1981-06-23-2007-01-02",
       "stream": "auxiliary",
       "group": "dwarf-planets",
       "kind": "historical",
       "startUtc": "1981-06-23T00:00:00Z",
-      "endUtc": "2007-01-01T00:00:00Z",
+      "endUtc": "2007-01-02T00:00:00Z",
       "stepSeconds": 86400,
-      "samplesPerBody": 9324,
+      "samplesPerBody": 9325,
       "bodyKeys": [
         "triton",
         "larissa",
@@ -10250,18 +10250,18 @@
       "contentType": "application/octet-stream",
       "compression": "gzip",
       "vectorEncoding": "float32-le",
-      "url": "../../data/ephemeris/v2/chunks/auxiliary/dwarf-planets/auxiliary-dwarf-planets-historical-1981-06-23-2007-01-01.bin.gz",
-      "byteLength": 590778,
-      "uncompressedByteLength": 671758,
-      "sha256": "851f82a5011b8e4858b800949a283ecc1e7cdcaf58c71b5a76008b8d0f421a61"
+      "url": "../../data/ephemeris/v2/chunks/auxiliary/dwarf-planets/auxiliary-dwarf-planets-historical-1981-06-23-2007-01-02.bin.gz",
+      "byteLength": 590857,
+      "uncompressedByteLength": 671830,
+      "sha256": "559654cbbe4898b37e4c666e3c2731fa808164806abc86499dc1694679a20fdb"
     },
     {
-      "id": "auxiliary-dwarf-planets-recent-2007-01-01-2027-01-01",
+      "id": "auxiliary-dwarf-planets-recent-2007-01-02-2027-01-02",
       "stream": "auxiliary",
       "group": "dwarf-planets",
       "kind": "recent",
-      "startUtc": "2007-01-01T00:00:00Z",
-      "endUtc": "2027-01-01T00:00:00Z",
+      "startUtc": "2007-01-02T00:00:00Z",
+      "endUtc": "2027-01-02T00:00:00Z",
       "stepSeconds": 86400,
       "samplesPerBody": 7306,
       "bodyKeys": [
@@ -10292,18 +10292,18 @@
       "contentType": "application/octet-stream",
       "compression": "gzip",
       "vectorEncoding": "float32-le",
-      "url": "../../data/ephemeris/v2/chunks/auxiliary/dwarf-planets/auxiliary-dwarf-planets-recent-2007-01-01-2027-01-01.bin.gz",
-      "byteLength": 1711007,
+      "url": "../../data/ephemeris/v2/chunks/auxiliary/dwarf-planets/auxiliary-dwarf-planets-recent-2007-01-02-2027-01-02.bin.gz",
+      "byteLength": 1711001,
       "uncompressedByteLength": 1929353,
-      "sha256": "9d2fd40dc152a60d8c2fcd2b6f6dab32fd898cbb9a171a8f80f321f9d8ce9071"
+      "sha256": "072bc8fc59268582eeddcd623634fecfed18446348f59af2c395bc32e5def04d"
     },
     {
-      "id": "auxiliary-belt-recent-2007-01-01-2027-01-01",
+      "id": "auxiliary-belt-recent-2007-01-02-2027-01-02",
       "stream": "auxiliary",
       "group": "belt",
       "kind": "recent",
-      "startUtc": "2007-01-01T00:00:00Z",
-      "endUtc": "2027-01-01T00:00:00Z",
+      "startUtc": "2007-01-02T00:00:00Z",
+      "endUtc": "2027-01-02T00:00:00Z",
       "stepSeconds": 86400,
       "samplesPerBody": 7306,
       "bodyKeys": [
@@ -10411,10 +10411,10 @@
       "contentType": "application/octet-stream",
       "compression": "gzip",
       "vectorEncoding": "float32-le",
-      "url": "../../data/ephemeris/v2/chunks/auxiliary/belt/auxiliary-belt-recent-2007-01-01-2027-01-01.bin.gz",
-      "byteLength": 8089910,
+      "url": "../../data/ephemeris/v2/chunks/auxiliary/belt/auxiliary-belt-recent-2007-01-02-2027-01-02.bin.gz",
+      "byteLength": 8089895,
       "uncompressedByteLength": 8680840,
-      "sha256": "9d23fe9bd4d77e767e3a491026adf5b25906528a62d2368f2de0d86cd84eabd6"
+      "sha256": "e4801834f6f0b82ff7505bc400477164b0528eea87b084d3820f8e345a0877fb"
     },
     {
       "id": "auxiliary-near-earth-historical-1766-07-23-1900-01-02",
@@ -10438,14 +10438,14 @@
       "sha256": "8cf353b4c11cb3b167603718a95c7104abb856a2afc298d34a44322f7a781fd3"
     },
     {
-      "id": "auxiliary-near-earth-historical-1900-01-02-2007-01-01",
+      "id": "auxiliary-near-earth-historical-1900-01-02-2007-01-02",
       "stream": "auxiliary",
       "group": "near-earth",
       "kind": "historical",
       "startUtc": "1900-01-02T00:00:00Z",
-      "endUtc": "2007-01-01T00:00:00Z",
+      "endUtc": "2007-01-02T00:00:00Z",
       "stepSeconds": 86400,
-      "samplesPerBody": 39081,
+      "samplesPerBody": 39082,
       "bodyKeys": [
         "bennu"
       ],
@@ -10453,18 +10453,18 @@
       "contentType": "application/octet-stream",
       "compression": "gzip",
       "vectorEncoding": "float32-le",
-      "url": "../../data/ephemeris/v2/chunks/auxiliary/near-earth/auxiliary-near-earth-historical-1900-01-02-2007-01-01.bin.gz",
-      "byteLength": 436066,
-      "uncompressedByteLength": 469353,
-      "sha256": "7453a5527eedf559bca3537d425ddfa2645c8c92152abccadf6cccb72c7d8ad7"
+      "url": "../../data/ephemeris/v2/chunks/auxiliary/near-earth/auxiliary-near-earth-historical-1900-01-02-2007-01-02.bin.gz",
+      "byteLength": 436073,
+      "uncompressedByteLength": 469365,
+      "sha256": "b8a0023c9435966a342fd04bcf2a1f6a250db34adf407612ec854350298c85aa"
     },
     {
-      "id": "auxiliary-near-earth-recent-2007-01-01-2027-01-01",
+      "id": "auxiliary-near-earth-recent-2007-01-02-2027-01-02",
       "stream": "auxiliary",
       "group": "near-earth",
       "kind": "recent",
-      "startUtc": "2007-01-01T00:00:00Z",
-      "endUtc": "2027-01-01T00:00:00Z",
+      "startUtc": "2007-01-02T00:00:00Z",
+      "endUtc": "2027-01-02T00:00:00Z",
       "stepSeconds": 86400,
       "samplesPerBody": 7306,
       "bodyKeys": [
@@ -10477,18 +10477,18 @@
       "contentType": "application/octet-stream",
       "compression": "gzip",
       "vectorEncoding": "float32-le",
-      "url": "../../data/ephemeris/v2/chunks/auxiliary/near-earth/auxiliary-near-earth-recent-2007-01-01-2027-01-01.bin.gz",
-      "byteLength": 326045,
+      "url": "../../data/ephemeris/v2/chunks/auxiliary/near-earth/auxiliary-near-earth-recent-2007-01-02-2027-01-02.bin.gz",
+      "byteLength": 326047,
       "uncompressedByteLength": 351089,
-      "sha256": "53c3340b65d97ba469acfd5ede6c4e29d9bcfe93564ddf6f91eb4d1e5ad40205"
+      "sha256": "3cefecbcaae027f8f75ae690b6f26383081c4d7e23bd00c1ba7ff91ec75acbeb"
     },
     {
-      "id": "auxiliary-comets-recent-2007-01-01-2027-01-01",
+      "id": "auxiliary-comets-recent-2007-01-02-2027-01-02",
       "stream": "auxiliary",
       "group": "comets",
       "kind": "recent",
-      "startUtc": "2007-01-01T00:00:00Z",
-      "endUtc": "2027-01-01T00:00:00Z",
+      "startUtc": "2007-01-02T00:00:00Z",
+      "endUtc": "2027-01-02T00:00:00Z",
       "stepSeconds": 86400,
       "samplesPerBody": 7306,
       "bodyKeys": [
@@ -10503,10 +10503,10 @@
       "contentType": "application/octet-stream",
       "compression": "gzip",
       "vectorEncoding": "float32-le",
-      "url": "../../data/ephemeris/v2/chunks/auxiliary/comets/auxiliary-comets-recent-2007-01-01-2027-01-01.bin.gz",
-      "byteLength": 476852,
+      "url": "../../data/ephemeris/v2/chunks/auxiliary/comets/auxiliary-comets-recent-2007-01-02-2027-01-02.bin.gz",
+      "byteLength": 476859,
       "uncompressedByteLength": 526447,
-      "sha256": "c7224d3bb93d594e98ca95836ade7a8945fc7785fa9bd359cbb38a39c6f85a11"
+      "sha256": "dbd119f5d588c496b2e52be1d425c4ada2594b55fb894e99195a3907e1983b3e"
     },
     {
       "id": "auxiliary-spacecraft-historical-1911-09-30-1972-03-04",
@@ -10650,14 +10650,14 @@
       "sha256": "cc43d73ff2b55762bc4ab2c6a47a95e6f8d88d6dfbe0f1ffb50d8c90b1ae91bc"
     },
     {
-      "id": "auxiliary-spacecraft-historical-2006-01-20-2007-01-01",
+      "id": "auxiliary-spacecraft-historical-2006-01-20-2007-01-02",
       "stream": "auxiliary",
       "group": "spacecraft",
       "kind": "historical",
       "startUtc": "2006-01-20T00:00:00Z",
-      "endUtc": "2007-01-01T00:00:00Z",
+      "endUtc": "2007-01-02T00:00:00Z",
       "stepSeconds": 86400,
-      "samplesPerBody": 347,
+      "samplesPerBody": 348,
       "bodyKeys": [
         "voyager-1",
         "voyager-2",
@@ -10670,18 +10670,18 @@
       "contentType": "application/octet-stream",
       "compression": "gzip",
       "vectorEncoding": "float32-le",
-      "url": "../../data/ephemeris/v2/chunks/auxiliary/spacecraft/auxiliary-spacecraft-historical-2006-01-20-2007-01-01.bin.gz",
-      "byteLength": 23330,
-      "uncompressedByteLength": 25430,
-      "sha256": "f052e0663d35adc20cbe22cb462f30fef0a550bd81674a612ddb433c1aec4235"
+      "url": "../../data/ephemeris/v2/chunks/auxiliary/spacecraft/auxiliary-spacecraft-historical-2006-01-20-2007-01-02.bin.gz",
+      "byteLength": 23394,
+      "uncompressedByteLength": 25502,
+      "sha256": "bf5eebd1e56a62617408a2e703fde398f4504c20db19c761e5c613950077087d"
     },
     {
-      "id": "auxiliary-spacecraft-recent-2007-01-01-2027-01-01",
+      "id": "auxiliary-spacecraft-recent-2007-01-02-2027-01-02",
       "stream": "auxiliary",
       "group": "spacecraft",
       "kind": "recent",
-      "startUtc": "2007-01-01T00:00:00Z",
-      "endUtc": "2027-01-01T00:00:00Z",
+      "startUtc": "2007-01-02T00:00:00Z",
+      "endUtc": "2027-01-02T00:00:00Z",
       "stepSeconds": 86400,
       "samplesPerBody": 7306,
       "bodyKeys": [
@@ -10701,10 +10701,10 @@
       "contentType": "application/octet-stream",
       "compression": "gzip",
       "vectorEncoding": "float32-le",
-      "url": "../../data/ephemeris/v2/chunks/auxiliary/spacecraft/auxiliary-spacecraft-recent-2007-01-01-2027-01-01.bin.gz",
-      "byteLength": 652337,
+      "url": "../../data/ephemeris/v2/chunks/auxiliary/spacecraft/auxiliary-spacecraft-recent-2007-01-02-2027-01-02.bin.gz",
+      "byteLength": 652368,
       "uncompressedByteLength": 964900,
-      "sha256": "0206947311cefcf5702b805e71fc082927512c065365d1809f2c0615adb2de3f"
+      "sha256": "ac7428d1d8edc211c7f1e263f5fe0ea2c89df9ee3b7fba4aa68d355f4c2fba17"
     }
   ]
 }
